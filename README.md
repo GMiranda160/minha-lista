@@ -118,7 +118,7 @@ npm install
 npm run dev                  # http://localhost:3000
 ```
 
-No Windows, basta dar dois cliques em `rodar-dev.bat`: ele confere o Node e o `.env.local`, instala as dependências na primeira vez, sobe o servidor e abre o navegador.
+No Windows, basta dar dois cliques em `iniciar.bat`: ele confere o Node e o `.env.local`, instala as dependências se faltarem, gera o build de produção se faltar (sem rodar testes) e sobe o servidor otimizado na porta livre a partir da 3000. `iniciar.bat build` força o rebuild; `iniciar.bat --so-checks` roda só as verificações.
 
 ### Contas de usuário
 
